@@ -18,12 +18,11 @@ Backend Developer from Germany 🇩🇪
 ## Featured Projects
 
 - DBP – Banking Microservices Backend
-- UnifiedOps – Microservice Platform Backend
-- Portfolio Website
+- Eventra 2.0 Production Ready Event Booking Platform
 
 ## Currently learning
 
-- System Design
+- Distributed Systems
 - Kubernetes
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
